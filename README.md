@@ -56,5 +56,5 @@ The dataset includes the following key attributes:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/GoodyLAD/Graduate-Admission-Prediction-Model-using-Machine-Learning.git
+   git clone https://github.com/Bhaskar409/Graduate-Admission-Prediction-Model-using-Machine-Learning.git
    cd Graduate-Admission-Prediction-Model-using-Machine-Learning
